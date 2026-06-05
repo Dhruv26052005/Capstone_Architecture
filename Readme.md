@@ -82,7 +82,6 @@ This document outlines the visual layout bounds, program boundaries, and persist
 
 The following architecture chart maps the core interactions between user wallets and the non-custodial Solana runtime layers. 
 
-*(GitHub will automatically render this as a dynamic flowchart diagram on your repository page)*
 
 ```mermaid
 graph TD
